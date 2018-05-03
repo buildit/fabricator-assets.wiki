@@ -9,8 +9,13 @@ Get access to the Hybris [source files](https://wipro365.sharepoint.com/sites/HP
 
 1. Unzip the source files (this might take a while).
 1. navigate to `installer` in a terminal
+1. Run `export JAVA_HOME=/Library/Java/Home`
 1. Run `./install.sh -r b2c_b2b_acc`
-
+1. Run `./install.sh -r b2c_b2b_acc initialize` to run all pre-configuration (this may take up to 1 hour)
+1. Run `./install.sh -r b2c_b2b_acc start`
+1. Visit http://localhost:9002 and login via username `admin` with password `nimda`
+  1. Visit http://localhost:9002/productcockpit to edit CMS content
+  1. Visit http://localhost:9002/smartedit to adjust the layout
 
 # Resource
 * Installation video https://www.udemy.com/introduction-to-sap-hybris/learn/v4/t/lecture/8211158?start=0
